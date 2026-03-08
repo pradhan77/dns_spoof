@@ -1,0 +1,8 @@
+Use Firefox Instead (Easiest Win for Your Demo)
+Download Firefox (portable version from mozilla.org if you don't want install).
+In Firefox:
+Go to Settings → Privacy & Security
+Scroll to HTTPS-Only Mode → Set to Don't enable HTTPS-Only Mode (or "Disable").
+Also: Type about:config in address bar → search network.stricttransportsecurity.preloadlist → set to false if it's true.
+Restart Firefox → Open private window → http://example.com (include http://).
+It should load your fake page — Firefox is way less aggressive on upgrades than Edge in 2026.

